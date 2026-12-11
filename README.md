@@ -10,7 +10,7 @@ BioTuring System is a GPU-accelerated single-cell and spatial platform developed
 
 Before installing the BioTuring System on Linux/K8S, some pre-installation steps are required:
 - Container runtime (Docker, Containerd)
-- The system has one or multiple NVIDIA GPU(s) (at least 16 GB memory per GPU)
+- The system has one or multiple NVIDIA GPU(s) (at least 16 GB memory per GPU).
 - SSL certificate and a domain name for users to securely access the platform on the web browser
 - A token obtained from BioTuring
 - At least 64 GB of root partition.
